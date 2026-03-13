@@ -1,0 +1,32 @@
+ 
+
+      *{    
+            font-family: "Montserrat", sans-serif;
+            font-optical-sizing: auto;                       /* default text font */
+            font-weight: weight;
+            font-style: normal;  
+        }
+        .h-font{
+           font-family: 'Montserrat', sans-serif;  /* heading font */
+        }
+        
+        input::-webkit-outer-spin-button,
+        input::-webkit-inner-spin-button {       /* hiding arrows in number input type */
+        -webkit-appearance: none;
+        margin: 0;
+        }
+
+
+
+
+      .h-line{
+         width: 150px;
+         margin: 0 auto;
+         height: 1.7px;
+      }
+
+      .custom-alert{
+         position: fixed;
+         top: 80px;
+         right: 25px;
+      }

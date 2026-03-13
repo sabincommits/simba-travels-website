@@ -1,0 +1,58 @@
+
+
+
+*{    
+   font-family: "Montserrat", sans-serif;
+   font-optical-sizing: auto;                       /* default text font */
+   font-weight: weight;
+   font-style: normal;  
+}
+
+   .h-font{
+      font-family: 'Montserrat', sans-serif;  /* class for this specific font */
+}
+   
+   input::-webkit-outer-spin-button,
+   input::-webkit-inner-spin-button {       /* hiding arrows in number input type */
+   -webkit-appearance: none;
+   margin: 0;
+}
+
+.custom-bg{
+   background-color: var(--teal);
+   border: 1px solid var(--teal);
+}
+
+.custom-bg:hover{
+   background-color: var(--teal_hover);
+   border-color: var(--teal_hover);
+}
+
+
+.h-line{
+   width: 150px;
+   margin: 0 auto;
+   height: 1.7px;
+}
+
+.custom-alert{
+   position: fixed;
+   top: 80px;
+   right: 25px;
+}
+
+#dashboard-menu{
+   position: fixed;
+   height: 100%;
+}
+
+@media screen and (max-width: 991px){
+   #dashboard-menu{
+      height: auto;
+      width: 100%;
+   }
+   #main-content{
+      margin-top: 60px;
+   }
+}
+
